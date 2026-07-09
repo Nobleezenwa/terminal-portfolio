@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#1b2d3a"/>
+  <circle cx="200" cy="200" r="150" fill="#193549" stroke="#ffc600" stroke-width="4"/>
+  <text x="200" y="228" font-family="'Roboto Mono', monospace" font-size="120" font-weight="700" fill="#ffc600" text-anchor="middle">NE</text>
+  <text x="200" y="330" font-family="'Roboto Mono', monospace" font-size="22" fill="#ccc" text-anchor="middle">~ $whoami</text>
+</svg>

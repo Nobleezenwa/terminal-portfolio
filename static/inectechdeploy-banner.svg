@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#193549"/>
+  <rect x="0" y="0" width="800" height="60" fill="#1b2d3a"/>
+  <circle cx="30" cy="30" r="8" fill="#be100e"/>
+  <circle cx="55" cy="30" r="8" fill="#ffc600"/>
+  <circle cx="80" cy="30" r="8" fill="#2ecc71"/>
+  <text x="400" y="200" font-family="'Roboto Mono', monospace" font-size="46" font-weight="700" fill="#ffc600" text-anchor="middle">INECTechDeploy</text>
+  <text x="400" y="250" font-family="'Roboto Mono', monospace" font-size="20" fill="#ccc" text-anchor="middle">Technical support deployment platform for INEC</text>
+  <text x="400" y="330" font-family="'Roboto Mono', monospace" font-size="16" fill="#047be3" text-anchor="middle">Laravel Octane · PHP · MySQL/PostgreSQL</text>
+</svg>
