@@ -6,7 +6,7 @@ import LsDisplay from "../components/LsDisplay"
 import Header from "../components/header"
 
 const IndexPage = () => (
-  <>
+  <> 
     <Seo title="Terminal Portfolio" />
     <Layout>
       <Header />
